@@ -145,6 +145,8 @@ This curated list is on very early stage. So, let's make it together!
    - Uploadcare plugin for Summernote. It will allow your users to upload files and images from local device, social networks, cloud storages without any backend code that is usually required to handle uploads.
 
 ### Misc
+ - [summernote-ai-detector](https://github.com/assetfeed/ai-detector-plugins/tree/main/packages/summernote)
+   - Adds a "Check for AI writing" toolbar button that sends English text to the AssetFeed AI detector and marks likely AI-written passages beside the text. The saved content and undo history stay untouched. Requires an API key.
  - [summernote-br](https://github.com/covistefan/summernote-br)
    - Adds the option to create soft linebreaks by pressing SHIFT+RETURN at the same time
  - [summernote-drafts](https://github.com/MissAllSunday/summernoteDrafts)
