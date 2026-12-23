@@ -137,6 +137,8 @@ This curated list is on very early stage. So, let's make it together!
    - Plugin for adding map to Summernote. It allows users to search for places with autocomplete (Google Places API) and add an embed map of the selected place to editor.
  - [summernote-nugget](https://github.com/pHAlkaline/summernote-plugins/tree/master/plugins/nugget)
    - Pre-defined custom code nuggets. You can add your own nuggets and insert them in the editor in one click.
+ - [summernote-plandalf](https://github.com/plandalf/summernote-plandalf)
+   - Adds buy buttons, checkouts and deadline timers. Works with the Lite and Bootstrap 5 builds.
  - [summernote-template](https://github.com/Nanakii/summernote-plugins/tree/master/plugin/template)
    - Dropdown of pre-defined custom templates. You can add your own html templates and insert them in the editor in one click.
  - [summernote-templates](https://github.com/DiemenDesign/summernote-templates)
